@@ -51,4 +51,3 @@ A sample HR analytics dataset (1,470 employee records, 35+ fields such as depart
 
 ## Author
 **Zainab Mapkar** : Computer Science Graduate, Sharjah, UAE 
-[LinkedIn](www.linkedin.com/in/zainab-mapkar-902529328)
